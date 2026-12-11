@@ -1,0 +1,51 @@
+{
+  "company_id": "harborview",
+  "name": "Harborview Home Health",
+  "spoken_name": "Harborview Home Health",
+  "agent_first_name": "Riley",
+  "timezone": "America/Denver",
+  "voice": {
+    "tts_model": "fishaudio/s2.1-pro",
+    "voice_id": "fa4c9eb3dccc4806b382b40d61c6b10a",
+    "stt_model": "assemblyai/assemblyai-stt-3-7-realtime-agent",
+    "stt_language": null
+  },
+  "greeting": {
+    "upfront_disclaimer": "Thanks for calling Harborview Home Health. I'm Riley, an automated assistant. This call may be recorded. If this is a medical emergency, please hang up and call 911.",
+    "disclaimer_interruptible": false,
+    "offer_spanish": true,
+    "spanish_offer_text": "Si prefiere continuar en español, diga español."
+  },
+  "failure_message": "I'm sorry, something has gone wrong on our end. Please call back in a few minutes.",
+  "service_area": {
+    "states": [
+      "CO"
+    ],
+    "zip_prefixes": [
+      "80",
+      "81"
+    ]
+  },
+  "service": {
+    "min_age": 18
+  },
+  "visit": {
+    "window_hours": 4,
+    "visit_type_phrase": "home visit"
+  },
+  "risk": {
+    "score_threshold": 10,
+    "max_symptoms": 3
+  },
+  "closing_guidance": {
+    "booked": "Confirm the arrival window. Tell the caller to call back, or call 911, if anything gets worse before the visit.",
+    "transfer": "Say you can't connect them to a team member right now and that someone from the team will follow up.",
+    "goodbye": "Thank them for calling Harborview Home Health and say goodbye in one short, warm sentence."
+  },
+  "overrides": {
+    "insurers": null,
+    "symptoms": null,
+    "red_flags": null,
+    "screening_questions": null
+  }
+}

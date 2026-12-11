@@ -1,0 +1,556 @@
+[
+  {
+    "id": "cough",
+    "name": "Cough",
+    "aliases": [
+      "coughing",
+      "hacking",
+      "can't stop coughing"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "J, W"
+  },
+  {
+    "id": "sore_throat",
+    "name": "Sore throat",
+    "aliases": [
+      "throat hurts",
+      "scratchy throat",
+      "strep"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "S, J, C"
+  },
+  {
+    "id": "nasal_congestion",
+    "name": "Stuffy or runny nose",
+    "aliases": [
+      "congestion",
+      "head cold",
+      "stuffed up"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "J, C"
+  },
+  {
+    "id": "sneezing",
+    "name": "Sneezing",
+    "aliases": [
+      "sneezing a lot"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "W"
+  },
+  {
+    "id": "sinus_pressure",
+    "name": "Sinus pain or pressure",
+    "aliases": [
+      "sinus infection",
+      "face pressure"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "S, J, C"
+  },
+  {
+    "id": "post_nasal_drip",
+    "name": "Post-nasal drip",
+    "aliases": [
+      "drainage down the throat"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "J"
+  },
+  {
+    "id": "earache",
+    "name": "Ear pain",
+    "aliases": [
+      "earache",
+      "ear infection",
+      "ear hurts"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "S, J, C"
+  },
+  {
+    "id": "ear_blockage",
+    "name": "Blocked ear or muffled hearing",
+    "aliases": [
+      "ear wax",
+      "plugged ear",
+      "fluid in ear"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "J"
+  },
+  {
+    "id": "swollen_tonsils",
+    "name": "Swollen tonsils",
+    "aliases": [
+      "tonsillitis",
+      "swollen glands in throat"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "S"
+  },
+  {
+    "id": "wheezing",
+    "name": "Mild wheezing",
+    "aliases": [
+      "wheezy",
+      "mild asthma flare"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 3,
+    "source": "W"
+  },
+  {
+    "id": "chest_congestion",
+    "name": "Chest congestion",
+    "aliases": [
+      "chest cold",
+      "bronchitis",
+      "phlegm"
+    ],
+    "category": "Breathing, ear, nose and throat",
+    "acuity": 1,
+    "source": "S, J"
+  },
+  {
+    "id": "fever",
+    "name": "Fever",
+    "aliases": [
+      "temperature",
+      "running a fever",
+      "chills with fever"
+    ],
+    "category": "General",
+    "acuity": 2,
+    "source": "S, J"
+  },
+  {
+    "id": "body_aches",
+    "name": "Body or muscle aches",
+    "aliases": [
+      "achy all over",
+      "sore muscles"
+    ],
+    "category": "General",
+    "acuity": 1,
+    "source": "W"
+  },
+  {
+    "id": "flu_symptoms",
+    "name": "Flu-like symptoms",
+    "aliases": [
+      "the flu",
+      "feels like flu"
+    ],
+    "category": "General",
+    "acuity": 2,
+    "source": "S, J, C"
+  },
+  {
+    "id": "covid_symptoms",
+    "name": "COVID-like symptoms",
+    "aliases": [
+      "think I have COVID",
+      "tested positive"
+    ],
+    "category": "General",
+    "acuity": 2,
+    "source": "S"
+  },
+  {
+    "id": "headache",
+    "name": "Headache",
+    "aliases": [
+      "head hurts",
+      "head pounding"
+    ],
+    "category": "General",
+    "acuity": 1,
+    "source": "J, W"
+  },
+  {
+    "id": "migraine",
+    "name": "Migraine",
+    "aliases": [
+      "migraine headache"
+    ],
+    "category": "General",
+    "acuity": 2,
+    "source": "J, W"
+  },
+  {
+    "id": "mild_dehydration",
+    "name": "Mild dehydration",
+    "aliases": [
+      "can't keep fluids up",
+      "very thirsty and weak"
+    ],
+    "category": "General",
+    "acuity": 3,
+    "source": "W"
+  },
+  {
+    "id": "nausea",
+    "name": "Nausea",
+    "aliases": [
+      "queasy",
+      "sick to my stomach"
+    ],
+    "category": "Stomach and digestion",
+    "acuity": 1,
+    "source": "S, W"
+  },
+  {
+    "id": "vomiting",
+    "name": "Vomiting",
+    "aliases": [
+      "throwing up",
+      "can't keep food down"
+    ],
+    "category": "Stomach and digestion",
+    "acuity": 2,
+    "source": "S, J"
+  },
+  {
+    "id": "diarrhea",
+    "name": "Diarrhea",
+    "aliases": [
+      "the runs",
+      "loose stools"
+    ],
+    "category": "Stomach and digestion",
+    "acuity": 2,
+    "source": "J, W"
+  },
+  {
+    "id": "stomach_pain",
+    "name": "Mild stomach pain",
+    "aliases": [
+      "belly ache",
+      "stomach cramps"
+    ],
+    "category": "Stomach and digestion",
+    "acuity": 2,
+    "source": "W"
+  },
+  {
+    "id": "heartburn",
+    "name": "Heartburn or acid reflux",
+    "aliases": [
+      "reflux",
+      "burning in chest after eating"
+    ],
+    "category": "Stomach and digestion",
+    "acuity": 1,
+    "source": "J"
+  },
+  {
+    "id": "food_poisoning",
+    "name": "Suspected food poisoning",
+    "aliases": [
+      "ate something bad",
+      "stomach bug"
+    ],
+    "category": "Stomach and digestion",
+    "acuity": 1,
+    "source": "J"
+  },
+  {
+    "id": "painful_urination",
+    "name": "Pain or burning when urinating",
+    "aliases": [
+      "burns to pee",
+      "UTI",
+      "bladder infection"
+    ],
+    "category": "Urinary",
+    "acuity": 2,
+    "source": "S, J, C"
+  },
+  {
+    "id": "frequent_urination",
+    "name": "Frequent or urgent urination",
+    "aliases": [
+      "going all the time",
+      "can't hold it"
+    ],
+    "category": "Urinary",
+    "acuity": 1,
+    "source": "S, J"
+  },
+  {
+    "id": "flank_pain",
+    "name": "Side or lower-back pain with urinary symptoms",
+    "aliases": [
+      "kidney stone",
+      "pain in my side"
+    ],
+    "category": "Urinary",
+    "acuity": 3,
+    "source": "J"
+  },
+  {
+    "id": "pink_eye",
+    "name": "Red or pink eye",
+    "aliases": [
+      "pink eye",
+      "eye is red and goopy"
+    ],
+    "category": "Eye",
+    "acuity": 1,
+    "source": "S, J, C"
+  },
+  {
+    "id": "eye_irritation",
+    "name": "Eye pain or irritation",
+    "aliases": [
+      "eye hurts",
+      "eye is burning"
+    ],
+    "category": "Eye",
+    "acuity": 1,
+    "source": "J"
+  },
+  {
+    "id": "foreign_body_eye",
+    "name": "Something in the eye",
+    "aliases": [
+      "got something in my eye"
+    ],
+    "category": "Eye",
+    "acuity": 2,
+    "source": "S, J"
+  },
+  {
+    "id": "scratched_eye",
+    "name": "Scratched eye",
+    "aliases": [
+      "scratched my eye"
+    ],
+    "category": "Eye",
+    "acuity": 2,
+    "source": "J"
+  },
+  {
+    "id": "rash",
+    "name": "Skin rash",
+    "aliases": [
+      "rash",
+      "broke out"
+    ],
+    "category": "Skin",
+    "acuity": 1,
+    "source": "J, C, W"
+  },
+  {
+    "id": "itching",
+    "name": "Itching",
+    "aliases": [
+      "itchy skin",
+      "can't stop scratching"
+    ],
+    "category": "Skin",
+    "acuity": 1,
+    "source": "W"
+  },
+  {
+    "id": "hives",
+    "name": "Hives or mild allergic reaction",
+    "aliases": [
+      "hives",
+      "welts",
+      "mild reaction"
+    ],
+    "category": "Skin",
+    "acuity": 2,
+    "source": "S, J"
+  },
+  {
+    "id": "seasonal_allergies",
+    "name": "Seasonal allergy symptoms",
+    "aliases": [
+      "allergies",
+      "hay fever"
+    ],
+    "category": "Skin",
+    "acuity": 1,
+    "source": "J, W"
+  },
+  {
+    "id": "skin_infection",
+    "name": "Red, warm, swollen skin",
+    "aliases": [
+      "skin infection",
+      "cellulitis",
+      "infected spot"
+    ],
+    "category": "Skin",
+    "acuity": 3,
+    "source": "S"
+  },
+  {
+    "id": "fungal_infection",
+    "name": "Fungal skin infection",
+    "aliases": [
+      "ringworm",
+      "athlete's foot"
+    ],
+    "category": "Skin",
+    "acuity": 1,
+    "source": "J"
+  },
+  {
+    "id": "shingles_rash",
+    "name": "Painful blistering rash on one side",
+    "aliases": [
+      "shingles"
+    ],
+    "category": "Skin",
+    "acuity": 2,
+    "source": "S"
+  },
+  {
+    "id": "insect_bite",
+    "name": "Insect bite or sting",
+    "aliases": [
+      "bee sting",
+      "bug bite",
+      "spider bite"
+    ],
+    "category": "Skin",
+    "acuity": 1,
+    "source": "S, J"
+  },
+  {
+    "id": "animal_bite",
+    "name": "Animal bite",
+    "aliases": [
+      "dog bite",
+      "cat bite"
+    ],
+    "category": "Skin",
+    "acuity": 3,
+    "source": "S, W"
+  },
+  {
+    "id": "minor_cut",
+    "name": "Cut that may need stitches",
+    "aliases": [
+      "cut",
+      "gash",
+      "laceration"
+    ],
+    "category": "Minor injuries",
+    "acuity": 2,
+    "source": "S, J, C"
+  },
+  {
+    "id": "minor_burn",
+    "name": "Minor burn",
+    "aliases": [
+      "burned my hand",
+      "small burn"
+    ],
+    "category": "Minor injuries",
+    "acuity": 2,
+    "source": "S, C, W"
+  },
+  {
+    "id": "bruise",
+    "name": "Bruise",
+    "aliases": [
+      "bruised",
+      "black and blue"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "S, W"
+  },
+  {
+    "id": "splinter",
+    "name": "Splinter or object stuck in skin",
+    "aliases": [
+      "splinter",
+      "sliver"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "S"
+  },
+  {
+    "id": "sprain",
+    "name": "Sprained ankle, wrist or knee",
+    "aliases": [
+      "twisted my ankle",
+      "rolled it"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "S, J, C"
+  },
+  {
+    "id": "muscle_strain",
+    "name": "Muscle strain",
+    "aliases": [
+      "pulled a muscle"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "S, C"
+  },
+  {
+    "id": "back_strain",
+    "name": "Back strain",
+    "aliases": [
+      "threw my back out",
+      "back spasm"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "W"
+  },
+  {
+    "id": "possible_fracture",
+    "name": "Possible simple broken bone",
+    "aliases": [
+      "think it's broken",
+      "can't put weight on it"
+    ],
+    "category": "Minor injuries",
+    "acuity": 3,
+    "source": "S, J, C"
+  },
+  {
+    "id": "minor_fall_injury",
+    "name": "Minor injury from a fall",
+    "aliases": [
+      "fell and banged my knee"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "W"
+  },
+  {
+    "id": "sports_injury",
+    "name": "Sports injury",
+    "aliases": [
+      "hurt playing",
+      "jammed finger"
+    ],
+    "category": "Minor injuries",
+    "acuity": 1,
+    "source": "S"
+  }
+]

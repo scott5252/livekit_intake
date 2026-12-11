@@ -1,0 +1,40 @@
+{
+  "preface": "I'm really sorry you're dealing with that. I want to make sure you get the right help.",
+  "categories": [
+    {
+      "id": "self_harm",
+      "enabled": true,
+      "trigger": "The caller says the patient is thinking about suicide or self-harm, or has harmed themselves on purpose.",
+      "examples": [
+        "I don't want to be here anymore",
+        "she said she wants to end her life"
+      ],
+      "not_examples": [
+        "I fell and hurt myself"
+      ],
+      "script": "If you are thinking about hurting yourself, please call or text 988, the Suicide and Crisis Lifeline, right now. If you are in immediate danger, call 911.",
+      "action": "end_call",
+      "repeat_script": true
+    },
+    {
+      "id": "overdose_poisoning",
+      "enabled": true,
+      "trigger": "The caller says the patient has taken too much of a medication or swallowed something poisonous.",
+      "examples": [],
+      "not_examples": [],
+      "script": "This may need emergency care right away. Please call 911, or Poison Control at 1-800-222-1222.",
+      "action": "end_call",
+      "repeat_script": true
+    },
+    {
+      "id": "abuse_assault",
+      "enabled": true,
+      "trigger": "The caller says the patient has been assaulted or hurt by a partner or family member.",
+      "examples": [],
+      "not_examples": [],
+      "script": "For your safety, please call 911 or go to the nearest emergency room.",
+      "action": "end_call",
+      "repeat_script": false
+    }
+  ]
+}

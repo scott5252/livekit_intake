@@ -1,0 +1,19 @@
+{
+  "call_id": "seed-demographics-ready",
+  "company_id": "harborview",
+  "caller_number": "+13035550142",
+  "demographics": {
+    "caller_role": "patient",
+    "caller_relationship": "not_applicable",
+    "caller_name": "not_applicable",
+    "patient_first_name": "Sam",
+    "patient_last_name": "Reed",
+    "phone": "3035550142",
+    "text_consent": true,
+    "address": { "street": "1425 Larimer Street", "unit": "not_applicable", "city": "Denver", "state": "CO", "zip": "80202" },
+    "dob": "1960-03-09",
+    "legal_sex": "male",
+    "saved": false
+  },
+  "outcome": { "status": "in_progress", "reason": null, "ended_by": null }
+}

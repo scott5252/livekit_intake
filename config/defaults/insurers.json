@@ -1,0 +1,913 @@
+[
+  {
+    "id": "unitedhealthcare",
+    "name": "UnitedHealthcare",
+    "aliases": [
+      "United",
+      "UHC",
+      "United Healthcare",
+      "AARP United"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "aetna",
+    "name": "Aetna",
+    "aliases": [
+      "Aetna CVS",
+      "CVS Health"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "cigna_healthcare",
+    "name": "Cigna Healthcare",
+    "aliases": [
+      "Cigna"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "humana",
+    "name": "Humana",
+    "aliases": [
+      "Humana Gold"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "kaiser_permanente",
+    "name": "Kaiser Permanente",
+    "aliases": [
+      "Kaiser"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "wellpoint",
+    "name": "Wellpoint",
+    "aliases": [
+      "Wellpoint"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "ambetter",
+    "name": "Ambetter",
+    "aliases": [
+      "Ambetter",
+      "Centene"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "health_net",
+    "name": "Health Net",
+    "aliases": [
+      "Health Net of California"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "molina_healthcare",
+    "name": "Molina Healthcare",
+    "aliases": [
+      "Molina"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "caresource",
+    "name": "CareSource",
+    "aliases": [
+      "Care Source"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "upmc_health_plan",
+    "name": "UPMC Health Plan",
+    "aliases": [
+      "UPMC"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "l_a_care_health_plan",
+    "name": "L.A. Care Health Plan",
+    "aliases": [
+      "LA Care"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "highmark",
+    "name": "Highmark",
+    "aliases": [
+      "Highmark Blue Cross Blue Shield",
+      "Highmark Blue Shield",
+      "Highmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "PA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "independence_blue_cross",
+    "name": "Independence Blue Cross",
+    "aliases": [
+      "IBX",
+      "Independence"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "carefirst_bluecross_blueshield",
+    "name": "CareFirst BlueCross BlueShield",
+    "aliases": [
+      "CareFirst"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "florida_blue",
+    "name": "Florida Blue",
+    "aliases": [
+      "Blue Cross Blue Shield of Florida",
+      "GuideWell"
+    ],
+    "type": "commercial",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_alabama",
+    "name": "Blue Cross and Blue Shield of Alabama",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "AL"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "premera_blue_cross_blue_shield_of_alaska",
+    "name": "Premera Blue Cross Blue Shield of Alaska",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Premera"
+    ],
+    "type": "commercial",
+    "states": [
+      "AK"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_arizona",
+    "name": "Blue Cross Blue Shield of Arizona",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "AZ"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "arkansas_blue_cross_and_blue_shield",
+    "name": "Arkansas Blue Cross and Blue Shield",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "AR"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_shield_of_california",
+    "name": "Blue Shield of California",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "CA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "anthem_blue_cross",
+    "name": "Anthem Blue Cross",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Anthem"
+    ],
+    "type": "commercial",
+    "states": [
+      "CA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "highmark_blue_cross_blue_shield_delaware",
+    "name": "Highmark Blue Cross Blue Shield Delaware",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Highmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "DE"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "hawaii_medical_service_association",
+    "name": "Hawaii Medical Service Association",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "HMSA"
+    ],
+    "type": "commercial",
+    "states": [
+      "HI"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_of_idaho",
+    "name": "Blue Cross of Idaho",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "ID"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "regence_blueshield_of_idaho",
+    "name": "Regence BlueShield of Idaho",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Regence"
+    ],
+    "type": "commercial",
+    "states": [
+      "ID"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_illinois",
+    "name": "Blue Cross and Blue Shield of Illinois",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "HCSC"
+    ],
+    "type": "commercial",
+    "states": [
+      "IL"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_kansas",
+    "name": "Blue Cross and Blue Shield of Kansas",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "KS"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_kansas_city",
+    "name": "Blue Cross and Blue Shield of Kansas City",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Blue KC"
+    ],
+    "type": "commercial",
+    "states": [
+      "KS",
+      "MO"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_louisiana",
+    "name": "Blue Cross and Blue Shield of Louisiana",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "LA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_massachusetts",
+    "name": "Blue Cross Blue Shield of Massachusetts",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "MA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_michigan",
+    "name": "Blue Cross Blue Shield of Michigan",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "MI"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_minnesota",
+    "name": "Blue Cross and Blue Shield of Minnesota",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "MN"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_mississippi",
+    "name": "Blue Cross and Blue Shield of Mississippi",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "MS"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_montana",
+    "name": "Blue Cross and Blue Shield of Montana",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "HCSC"
+    ],
+    "type": "commercial",
+    "states": [
+      "MT"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_nebraska",
+    "name": "Blue Cross and Blue Shield of Nebraska",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "NE"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "horizon_blue_cross_blue_shield_of_new_jersey",
+    "name": "Horizon Blue Cross Blue Shield of New Jersey",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "NJ"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_new_mexico",
+    "name": "Blue Cross and Blue Shield of New Mexico",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "HCSC"
+    ],
+    "type": "commercial",
+    "states": [
+      "NM"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "excellus_bluecross_blueshield",
+    "name": "Excellus BlueCross BlueShield",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "NY"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "highmark_blue_cross_blue_shield_of_western_new_york",
+    "name": "Highmark Blue Cross Blue Shield of Western New York",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Highmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "NY"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "highmark_blue_shield_of_northeastern_new_york",
+    "name": "Highmark Blue Shield of Northeastern New York",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Highmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "NY"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_north_carolina",
+    "name": "Blue Cross and Blue Shield of North Carolina",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "NC"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_north_dakota",
+    "name": "Blue Cross Blue Shield of North Dakota",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "ND"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_oklahoma",
+    "name": "Blue Cross and Blue Shield of Oklahoma",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "HCSC"
+    ],
+    "type": "commercial",
+    "states": [
+      "OK"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "regence_bluecross_blueshield_of_oregon",
+    "name": "Regence BlueCross BlueShield of Oregon",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Regence"
+    ],
+    "type": "commercial",
+    "states": [
+      "OR"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "capital_blue_cross",
+    "name": "Capital Blue Cross",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "PA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_rhode_island",
+    "name": "Blue Cross & Blue Shield of Rhode Island",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "RI"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_south_carolina",
+    "name": "Blue Cross Blue Shield of South Carolina",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "SC"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "bluecross_blueshield_of_tennessee",
+    "name": "BlueCross BlueShield of Tennessee",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "TN"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_and_blue_shield_of_texas",
+    "name": "Blue Cross and Blue Shield of Texas",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "HCSC"
+    ],
+    "type": "commercial",
+    "states": [
+      "TX"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "regence_bluecross_blueshield_of_utah",
+    "name": "Regence BlueCross BlueShield of Utah",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Regence"
+    ],
+    "type": "commercial",
+    "states": [
+      "UT"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_vermont",
+    "name": "Blue Cross Blue Shield of Vermont",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "VT"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "premera_blue_cross_of_washington",
+    "name": "Premera Blue Cross of Washington",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Premera"
+    ],
+    "type": "commercial",
+    "states": [
+      "WA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "regence_blueshield_washington",
+    "name": "Regence BlueShield of Washington",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Regence"
+    ],
+    "type": "commercial",
+    "states": [
+      "WA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "highmark_blue_cross_blue_shield_west_virginia",
+    "name": "Highmark Blue Cross Blue Shield West Virginia",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Highmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "WV"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "blue_cross_blue_shield_of_wyoming",
+    "name": "Blue Cross Blue Shield of Wyoming",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "WY"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "triple_s",
+    "name": "Triple-S",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS"
+    ],
+    "type": "commercial",
+    "states": [
+      "PR",
+      "VI"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "wellmark_blue_cross_and_blue_shield_of_iowa",
+    "name": "Wellmark Blue Cross and Blue Shield of Iowa",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Wellmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "IA"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "wellmark_blue_cross_and_blue_shield_of_south_dakota",
+    "name": "Wellmark Blue Cross and Blue Shield of South Dakota",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Wellmark"
+    ],
+    "type": "commercial",
+    "states": [
+      "SD"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "anthem_blue_cross_and_blue_shield",
+    "name": "Anthem Blue Cross and Blue Shield",
+    "aliases": [
+      "Blue Cross",
+      "Blue Shield",
+      "Blue Cross Blue Shield",
+      "BCBS",
+      "Anthem"
+    ],
+    "type": "commercial",
+    "states": [
+      "CO",
+      "CT",
+      "GA",
+      "IN",
+      "KY",
+      "ME",
+      "MO",
+      "NV",
+      "NH",
+      "NY",
+      "OH",
+      "VA",
+      "WI"
+    ],
+    "needs_carrier": false
+  },
+  {
+    "id": "medicare",
+    "name": "Medicare",
+    "aliases": [
+      "Original Medicare",
+      "Medicare Part B",
+      "red white and blue card"
+    ],
+    "type": "medicare",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "medicare_advantage",
+    "name": "Medicare Advantage",
+    "aliases": [
+      "Part C"
+    ],
+    "type": "medicare",
+    "states": [],
+    "needs_carrier": true
+  },
+  {
+    "id": "medicaid",
+    "name": "Medicaid",
+    "aliases": [
+      "State Medicaid",
+      "Medi-Cal",
+      "Apple Health",
+      "Health First Colorado"
+    ],
+    "type": "medicaid",
+    "states": [],
+    "needs_carrier": false
+  },
+  {
+    "id": "tricare",
+    "name": "TRICARE",
+    "aliases": [
+      "Tricare for Life"
+    ],
+    "type": "military",
+    "states": [],
+    "needs_carrier": false
+  }
+]

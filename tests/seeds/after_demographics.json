@@ -1,0 +1,24 @@
+{
+  "call_id": "seed-after-demographics",
+  "company_id": "harborview",
+  "dialed_number": "+15555550100",
+  "caller_number": "+13035550142",
+  "demographics": {
+    "caller_role": "other",
+    "caller_relationship": "child",
+    "caller_name": "Dana Lopez",
+    "patient_first_name": "Maria",
+    "patient_last_name": "Lopez",
+    "phone": "3035550142",
+    "text_consent": true,
+    "address": { "street": "1425 Larimer Street", "unit": "Apt 4B", "city": "Denver", "state": "CO", "zip": "80202" },
+    "dob": "1948-03-09",
+    "legal_sex": "female",
+    "saved": true
+  },
+  "carry_forward": [
+    { "for_agent": "risk_stratification", "topic": "symptoms", "caller_words": "she's had a bad cough since Sunday", "noted_by": "demographics" }
+  ],
+  "follow_ups": [],
+  "outcome": { "status": "in_progress", "reason": null, "ended_by": null }
+}

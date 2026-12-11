@@ -1,0 +1,166 @@
+[
+  {
+    "id": "chest_pain",
+    "enabled": true,
+    "description": "Chest pain or pressure, or signs of a heart attack",
+    "examples": [
+      "my chest feels tight",
+      "pressure in my chest"
+    ],
+    "not_examples": [
+      "chest cold",
+      "cough in my chest"
+    ],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "trouble_breathing",
+    "enabled": true,
+    "description": "Severe shortness of breath or struggling to breathe",
+    "examples": [
+      "I can't catch my breath",
+      "she's gasping for air"
+    ],
+    "not_examples": [
+      "stuffy nose"
+    ],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "stroke_signs",
+    "enabled": true,
+    "description": "Sudden face drooping, arm weakness or slurred speech",
+    "examples": [
+      "his face is drooping",
+      "her speech is slurred all of a sudden"
+    ],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "severe_bleeding",
+    "enabled": true,
+    "description": "Bleeding that will not stop",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "loss_of_consciousness",
+    "enabled": true,
+    "description": "Passed out, unresponsive, or sudden confusion",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "head_or_spine_injury",
+    "enabled": true,
+    "description": "Serious head injury or suspected spine injury",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "infant_fever",
+    "enabled": true,
+    "description": "Fever in a baby under 3 months",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "high_fever",
+    "enabled": true,
+    "description": "Temperature at or above 104°F",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "severe_burn",
+    "enabled": true,
+    "description": "Large or deep burn",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "open_fracture",
+    "enabled": true,
+    "description": "Bone visible or limb badly deformed",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "seizure",
+    "enabled": true,
+    "description": "Seizure",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "severe_allergic_reaction",
+    "enabled": true,
+    "description": "Trouble breathing or swelling of face or throat with a reaction",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "severe_abdominal_pain",
+    "enabled": true,
+    "description": "Sudden, severe stomach pain, or vomiting with blood",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "pregnancy_emergency",
+    "enabled": true,
+    "description": "Heavy bleeding or severe pain in pregnancy",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  },
+  {
+    "id": "worst_headache",
+    "enabled": true,
+    "description": "Sudden, severe headache with fever, confusion or weakness",
+    "examples": [],
+    "not_examples": [],
+    "script": "What you're describing needs emergency care. Please hang up and call 911, or go to the nearest emergency room.",
+    "action": "transfer",
+    "repeat_script": false
+  }
+]

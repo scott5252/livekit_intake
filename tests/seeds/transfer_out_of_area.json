@@ -1,0 +1,6 @@
+{
+  "call_id": "seed-transfer",
+  "company_id": "harborview",
+  "demographics": { "caller_role": "patient", "patient_first_name": "Sam", "patient_last_name": "Reed" },
+  "outcome": { "status": "in_progress", "reason": "out_of_area", "ended_by": null }
+}

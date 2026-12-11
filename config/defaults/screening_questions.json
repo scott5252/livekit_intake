@@ -1,0 +1,60 @@
+{
+  "cough": [
+    {
+      "id": "cough-1",
+      "text": "Is the cough making it hard to catch your breath?",
+      "weight_yes": 10
+    },
+    {
+      "id": "cough-2",
+      "text": "Has it lasted more than three weeks?",
+      "weight_yes": 3
+    },
+    {
+      "id": "cough-3",
+      "text": "Any fever along with it?",
+      "weight_yes": 2
+    }
+  ],
+  "fever": [
+    {
+      "id": "fever-1",
+      "text": "Has the fever lasted more than three days?",
+      "weight_yes": 5
+    },
+    {
+      "id": "fever-2",
+      "text": "Is there a stiff neck or a new rash along with it?",
+      "weight_yes": 10
+    },
+    {
+      "id": "fever-3",
+      "text": "Is it hard to keep fluids down?",
+      "weight_yes": 3
+    }
+  ],
+  "headache": [
+    {
+      "id": "headache-1",
+      "text": "Is this headache different from ones in the past?",
+      "weight_yes": 4
+    },
+    {
+      "id": "headache-2",
+      "text": "Has it lasted more than two days?",
+      "weight_yes": 3
+    }
+  ],
+  "_default": [
+    {
+      "id": "gen-1",
+      "text": "Is it getting worse quickly?",
+      "weight_yes": 5
+    },
+    {
+      "id": "gen-2",
+      "text": "Has it kept you from eating, drinking or sleeping?",
+      "weight_yes": 3
+    }
+  ]
+}

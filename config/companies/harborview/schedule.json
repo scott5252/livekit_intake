@@ -1,0 +1,50 @@
+{
+  "days": [
+    {
+      "day_offset": 0,
+      "windows": [
+        {
+          "id": "d0-w1",
+          "start": "08:00",
+          "end": "12:00",
+          "capacity": 1
+        },
+        {
+          "id": "d0-w2",
+          "start": "12:00",
+          "end": "16:00",
+          "capacity": 0
+        },
+        {
+          "id": "d0-w3",
+          "start": "16:00",
+          "end": "20:00",
+          "capacity": 2
+        }
+      ]
+    },
+    {
+      "day_offset": 1,
+      "windows": [
+        {
+          "id": "d1-w1",
+          "start": "08:00",
+          "end": "12:00",
+          "capacity": 2
+        },
+        {
+          "id": "d1-w2",
+          "start": "12:00",
+          "end": "16:00",
+          "capacity": 2
+        },
+        {
+          "id": "d1-w3",
+          "start": "16:00",
+          "end": "20:00",
+          "capacity": 1
+        }
+      ]
+    }
+  ]
+}

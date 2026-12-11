@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skills": {
+    "building-livekit-agents": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-livekit-agents/SKILL.md",
+      "computedHash": "da28e4ef9e3028269d8795b6a5dd3cd49ae825066ef14ea23ca712a40ac5da15"
+    },
+    "debugging-livekit-agents": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/debugging-livekit-agents/SKILL.md",
+      "computedHash": "97a78e971125a75b3709e6b026323ddaa571e3adeadc5ffb7edf3c15567b330e"
+    },
+    "improving-livekit-agents": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/improving-livekit-agents/SKILL.md",
+      "computedHash": "adafd010c09a4bec19622c944742a6c8996e7d40cf052a570e5d462d076240a4"
+    },
+    "operating-livekit-agents": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/operating-livekit-agents/SKILL.md",
+      "computedHash": "ea17289533403ad262671216037fd1568790799c467895137b6debb3305d1a69"
+    },
+    "reading-livekit-docs": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/reading-livekit-docs/SKILL.md",
+      "computedHash": "a71518bcf01b7e45fac58ed2cb25fa8faff8dc0af0e541416ba8d0eff4f2a763"
+    },
+    "reviewing-livekit-eval-results": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/reviewing-livekit-eval-results/SKILL.md",
+      "computedHash": "c55261001634c167084f04d10c11d08f65593067c802e9111947f58558e6ffaa"
+    },
+    "running-livekit-simulations": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/running-livekit-simulations/SKILL.md",
+      "computedHash": "3f12e2be1ecced9175bde245d89cae31d0b82cc4676c69fb7d5a54795963fb79"
+    },
+    "testing-livekit-agents": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/testing-livekit-agents/SKILL.md",
+      "computedHash": "17397b9be9521600cc12cdc154b48a796932f0aedc4fc5d873ce106edda03b09"
+    },
+    "writing-livekit-evals": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/writing-livekit-evals/SKILL.md",
+      "computedHash": "6d007655c4b6221566480c2c628787538cff13a063b74e2685acb679ffb009ab"
+    },
+    "writing-livekit-scenarios": {
+      "source": "livekit/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/writing-livekit-scenarios/SKILL.md",
+      "computedHash": "3d2c639211a5e556a6b9f0b62432a7a41dc2ae72f5c70063a7ef586cfbdba5e5"
+    }
+  }
+}
